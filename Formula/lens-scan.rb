@@ -9,23 +9,23 @@ class LensScan < Formula
   # have installed. The archives are ad-hoc signed, so Gatekeeper is content.
   on_macos do
     on_arm do
-      url "https://github.com/bropines/chrome-lens-py/releases/download/v4.0.2/lens_scan-macos-arm64.zip"
-      sha256 "c5c8d683bbb1646f42a32e8b1818e6e16752ef496e180cda0c57617b2f7eef7b"
+      url "https://github.com/bropines/chrome-lens-py/releases/download/v4.1.0/lens_scan-macos-arm64.zip"
+      sha256 "908833cc2afbd0e8f4a1f477d836da030b602db421593d748e3885f31d350ad4"
     end
     on_intel do
-      url "https://github.com/bropines/chrome-lens-py/releases/download/v4.0.2/lens_scan-macos-x86_64.zip"
-      sha256 "a31ba1ebe051d3fe24c4adc14a560b738c7f4d83d2debbb250041b17c06707fa"
+      url "https://github.com/bropines/chrome-lens-py/releases/download/v4.1.0/lens_scan-macos-x86_64.zip"
+      sha256 "49222249e076023a4be9b319137c85f916d621510c1cb7a104794aa86b7eb5ef"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bropines/chrome-lens-py/releases/download/v4.0.2/lens_scan-linux-amd64.zip"
-      sha256 "917bdb5de29807695152a1df3dda419749d1b7f4e16416f872cb3e3d17a9a764"
+      url "https://github.com/bropines/chrome-lens-py/releases/download/v4.1.0/lens_scan-linux-amd64.zip"
+      sha256 "69fc522abc116dadf65ebb1d9a98cba96d36ed044dd130bf0c7944cc68c55d24"
     end
     on_arm do
-      url "https://github.com/bropines/chrome-lens-py/releases/download/v4.0.2/lens_scan-linux-arm64.zip"
-      sha256 "5cf347b06ae8006ddcf41f435237a6d755ab6732d27472404dce77492add5af6"
+      url "https://github.com/bropines/chrome-lens-py/releases/download/v4.1.0/lens_scan-linux-arm64.zip"
+      sha256 "64127a089137a8936cc747a35bcc85e8d91fd4d1a3e2d069c16a3c505e674545"
     end
   end
 
